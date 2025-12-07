@@ -34,10 +34,10 @@ O projeto segue os princípios de **Clean Architecture** e **12-Factor App**.
 
 ```mermaid
 graph LR
-    User[Usuário/Frontend] -->|POST /analyze| API[FastAPI Container]
-    API -->|Validation| Pydantic[Schema Check]
-    Pydantic -->|Valid JSON| Service[LLM Service]
-    Service -->|Async HTTP Request| Ollama[Ollama Host (Llama 3)]
+    User["Usuário/Frontend"] -->|POST /analyze| API["FastAPI Container"]
+    API -->|Validation| Pydantic["Schema Check"]
+    Pydantic -->|Valid JSON| Service["LLM Service"]
+    Service -->|Async HTTP Request| Ollama["Ollama Host (Llama 3)"]
     Ollama -->|Structured JSON| Service
     Service -->|Response| User
 ```
